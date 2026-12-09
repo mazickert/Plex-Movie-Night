@@ -4,16 +4,6 @@ Spin a wheel to pick tonight's movie from your own Plex library.
 
 It's a single static page. There is no backend and no database: each visitor signs in with their own Plex account, and the page talks directly from their browser to plex.tv and to their own Plex server. Sign-in tokens stay in that browser's local storage.
 
-## Publish on GitHub Pages
-
-1. Create a new public repository on GitHub (for example `movie-night-wheel`).
-2. Upload `index.html` and this `README.md` to the root of the repository (**Add file → Upload files**), then commit.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, set **Source** to **Deploy from a branch**, choose branch `main` and folder `/ (root)`, and save.
-5. After a minute or two the site is live at `https://YOUR-USERNAME.github.io/movie-night-wheel/`.
-
-To update the app later, upload a new `index.html` to the repository and commit. Pages republishes automatically.
-
 ## What visitors need
 
 - A Plex account and a Plex Media Server with a movie library.
